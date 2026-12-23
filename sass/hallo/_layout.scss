@@ -133,8 +133,8 @@ main {
         }
     }
 
-    // Desktop game: Steam's landscape header capsule instead of a square app icon
-    .steam-game {
+    // Landscape capsule instead of a square app icon
+    .featured-game {
         max-width: 3 * $icon-size + 2 * $icon-gap;
         margin: 40px auto 0;
 
@@ -154,7 +154,7 @@ main {
             }
         }
 
-        .steam-badge {
+        .badge {
             $inset: 14px;
 
             position: absolute;
@@ -166,6 +166,8 @@ main {
             padding: 5px 10px;
             border-radius: $icon-radius - $inset;
             background: rgba(23, 26, 33, 0.85);
+            // Keeps the pill visible on dark capsules
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
             font-size: 0.7rem;
 
             img {
